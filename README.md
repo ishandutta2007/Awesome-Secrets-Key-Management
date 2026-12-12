@@ -55,93 +55,93 @@ Sorted by company size (annual revenue / valuation, descending).
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending).
+Sorted by GitHub Stars_Count (descending).
 
-- **[Vaultwarden (`dani-garcia/vaultwarden`)](https://github.com/dani-garcia/vaultwarden)** [![GitHub stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
+- **[Vaultwarden (`dani-garcia/vaultwarden`)](https://github.com/dani-garcia/vaultwarden)** [![GitHub_Stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
   Lightweight, self-hosted open-source Bitwarden-compatible server written in Rust supporting shared organization collections, CLI automation, RBAC, MFA, and audit logs.
 
-- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical)** [![GitHub stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
+- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical)** [![GitHub_Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
   Modern, all-in-one open-source SecretOps, KMS, and PKI platform (Doppler/Vault alternative) featuring a polished web UI, SDKs, Kubernetes operator, and secret scanning.
 
-- **[Gitleaks (`gitleaks/gitleaks`)](https://github.com/gitleaks/gitleaks)** [![GitHub stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+- **[Gitleaks (`gitleaks/gitleaks`)](https://github.com/gitleaks/gitleaks)** [![GitHub_Stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
   Fast, lightweight open-source SAST tool for detecting hardcoded secrets, API keys, and tokens across Git repositories, commits, and pre-commit hooks.
 
-- **[TruffleHog (`trufflesecurity/trufflehog`)](https://github.com/trufflesecurity/trufflehog)** [![GitHub stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+- **[TruffleHog (`trufflesecurity/trufflehog`)](https://github.com/trufflesecurity/trufflehog)** [![GitHub_Stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
   Comprehensive open-source secret scanner capable of discovering, classifying, and actively verifying 800+ credential types across Git, S3, Docker images, and filesystems.
 
-- **[age (`FiloSottile/age`)](https://github.com/FiloSottile/age)** [![GitHub stars](https://img.shields.io/github/stars/FiloSottile/age?style=social&color=white)](https://github.com/FiloSottile/age/stargazers)  
+- **[age (`FiloSottile/age`)](https://github.com/FiloSottile/age)** [![GitHub_Stars](https://img.shields.io/github/stars/FiloSottile/age?style=social&color=white)](https://github.com/FiloSottile/age/stargazers)  
   Simple, modern, and secure open-source file encryption tool and Go library widely paired with SOPS for GitOps secrets encryption without PGP complexity.
 
-- **[Mozilla SOPS (`getsops/sops`)](https://github.com/getsops/sops)** [![GitHub stars](https://img.shields.io/github/stars/getsops/sops?style=social&color=white)](https://github.com/getsops/sops/stargazers)  
+- **[Mozilla SOPS (`getsops/sops`)](https://github.com/getsops/sops)** [![GitHub_Stars](https://img.shields.io/github/stars/getsops/sops?style=social&color=white)](https://github.com/getsops/sops/stargazers)  
   Ubiquitous open-source editor and CLI for encrypting YAML, JSON, ENV, and INI files in Git using AWS KMS, GCP KMS, Azure Key Vault, age, or PGP keys.
 
-- **[Bitwarden Server (`bitwarden/server`)](https://github.com/bitwarden/server)** [![GitHub stars](https://img.shields.io/github/stars/bitwarden/server?style=social&color=white)](https://github.com/bitwarden/server/stargazers)  
+- **[Bitwarden Server (`bitwarden/server`)](https://github.com/bitwarden/server)** [![GitHub_Stars](https://img.shields.io/github/stars/bitwarden/server?style=social&color=white)](https://github.com/bitwarden/server/stargazers)  
   Official open-source Bitwarden backend infrastructure for self-hosted password, credential, and secrets management.
 
-- **[git-secrets (`awslabs/git-secrets`)](https://github.com/awslabs/git-secrets)** [![GitHub stars](https://img.shields.io/github/stars/awslabs/git-secrets?style=social&color=white)](https://github.com/awslabs/git-secrets/stargazers)  
+- **[git-secrets (`awslabs/git-secrets`)](https://github.com/awslabs/git-secrets)** [![GitHub_Stars](https://img.shields.io/github/stars/awslabs/git-secrets?style=social&color=white)](https://github.com/awslabs/git-secrets/stargazers)  
   AWS Labs utility that prevents you from committing passwords, AWS keys, and other sensitive information to a Git repository.
 
-- **[Git-Crypt (`AGWA/git-crypt`)](https://github.com/AGWA/git-crypt)** [![GitHub stars](https://img.shields.io/github/stars/AGWA/git-crypt?style=social&color=white)](https://github.com/AGWA/git-crypt/stargazers)  
+- **[Git-Crypt (`AGWA/git-crypt`)](https://github.com/AGWA/git-crypt)** [![GitHub_Stars](https://img.shields.io/github/stars/AGWA/git-crypt?style=social&color=white)](https://github.com/AGWA/git-crypt/stargazers)  
   Transparent file encryption in Git repositories allowing developers to collaborate on mixed public/private repos seamlessly.
 
-- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub_Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
   Linux Foundation open-source, community-driven fork of HashiCorp Vault providing dynamic secrets, encryption-as-a-service (Transit), PKI, and identity-based access control.
 
-- **[Bitnami Sealed Secrets (`bitnami-labs/sealed-secrets`)](https://github.com/bitnami-labs/sealed-secrets)** [![GitHub stars](https://img.shields.io/github/stars/bitnami-labs/sealed-secrets?style=social&color=white)](https://github.com/bitnami-labs/sealed-secrets/stargazers)  
+- **[Bitnami Sealed Secrets (`bitnami-labs/sealed-secrets`)](https://github.com/bitnami-labs/sealed-secrets)** [![GitHub_Stars](https://img.shields.io/github/stars/bitnami-labs/sealed-secrets?style=social&color=white)](https://github.com/bitnami-labs/sealed-secrets/stargazers)  
   Popular Kubernetes controller and CLI (`kubeseal`) enabling teams to encrypt Kubernetes `Secret` manifests into safe `SealedSecret` CRDs stored directly in Git.
 
-- **[gopass (`gopasspw/gopass`)](https://github.com/gopasspw/gopass)** [![GitHub stars](https://img.shields.io/github/stars/gopasspw/gopass?style=social&color=white)](https://github.com/gopasspw/gopass/stargazers)  
+- **[gopass (`gopasspw/gopass`)](https://github.com/gopasspw/gopass)** [![GitHub_Stars](https://img.shields.io/github/stars/gopasspw/gopass?style=social&color=white)](https://github.com/gopasspw/gopass/stargazers)  
   Slightly more awesome standard UNIX password manager for teams, written in Go and built on Git and GPG/age.
 
-- **[External Secrets Operator (`external-secrets/external-secrets`)](https://github.com/external-secrets/external-secrets)** [![GitHub stars](https://img.shields.io/github/stars/external-secrets/external-secrets?style=social&color=white)](https://github.com/external-secrets/external-secrets/stargazers)  
+- **[External Secrets Operator (`external-secrets/external-secrets`)](https://github.com/external-secrets/external-secrets)** [![GitHub_Stars](https://img.shields.io/github/stars/external-secrets/external-secrets?style=social&color=white)](https://github.com/external-secrets/external-secrets/stargazers)  
   CNCF sandbox Kubernetes operator that synchronizes secrets from OpenBao, Vault, AWS Secrets Manager, GCP, Azure, and Infisical into native Kubernetes Secrets.
 
-- **[Passbolt (`passbolt/passbolt_api`)](https://github.com/passbolt/passbolt_api)** [![GitHub stars](https://img.shields.io/github/stars/passbolt/passbolt_api?style=social&color=white)](https://github.com/passbolt/passbolt_api/stargazers)  
+- **[Passbolt (`passbolt/passbolt_api`)](https://github.com/passbolt/passbolt_api)** [![GitHub_Stars](https://img.shields.io/github/stars/passbolt/passbolt_api?style=social&color=white)](https://github.com/passbolt/passbolt_api/stargazers)  
   Open-source, OpenPGP-based team password and credential manager engineered for DevOps and security teams with granular sharing and CLI/API access.
 
-- **[dotenvx (`dotenvx/dotenvx`)](https://github.com/dotenvx/dotenvx)** [![GitHub stars](https://img.shields.io/github/stars/dotenvx/dotenvx?style=social&color=white)](https://github.com/dotenvx/dotenvx/stargazers)  
+- **[dotenvx (`dotenvx/dotenvx`)](https://github.com/dotenvx/dotenvx)** [![GitHub_Stars](https://img.shields.io/github/stars/dotenvx/dotenvx?style=social&color=white)](https://github.com/dotenvx/dotenvx/stargazers)  
   Modern open-source evolution of `dotenv` adding public-key `.env` encryption (`dotenvx encrypt`), multi-environment management, and cross-platform injection.
 
-- **[detect-secrets (`Yelp/detect-secrets`)](https://github.com/Yelp/detect-secrets)** [![GitHub stars](https://img.shields.io/github/stars/Yelp/detect-secrets?style=social&color=white)](https://github.com/Yelp/detect-secrets/stargazers)  
+- **[detect-secrets (`Yelp/detect-secrets`)](https://github.com/Yelp/detect-secrets)** [![GitHub_Stars](https://img.shields.io/github/stars/Yelp/detect-secrets?style=social&color=white)](https://github.com/Yelp/detect-secrets/stargazers)  
   Yelp's enterprise-focused open-source secret scanning client designed to prevent new secrets from entering codebases via baseline allowlisting and pre-commit checks.
 
-- **[Teller (`tellerops/teller`)](https://github.com/tellerops/teller)** [![GitHub stars](https://img.shields.io/github/stars/tellerops/teller?style=social&color=white)](https://github.com/tellerops/teller/stargazers)  
+- **[Teller (`tellerops/teller`)](https://github.com/tellerops/teller)** [![GitHub_Stars](https://img.shields.io/github/stars/tellerops/teller?style=social&color=white)](https://github.com/tellerops/teller/stargazers)  
   Cloud-native open-source secret management CLI that loads secrets from multiple vaults directly into process memory without touching disk.
 
-- **[SPIRE (`spiffe/spire`)](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+- **[SPIRE (`spiffe/spire`)](https://github.com/spiffe/spire)** [![GitHub_Stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
   CNCF project eliminating static API secrets altogether by issuing short-lived cryptographic SVID workload identities automatically.
 
-- **[Keywhiz (`square/keywhiz`)](https://github.com/square/keywhiz)** [![GitHub stars](https://img.shields.io/github/stars/square/keywhiz?style=social&color=white)](https://github.com/square/keywhiz/stargazers)  
+- **[Keywhiz (`square/keywhiz`)](https://github.com/square/keywhiz)** [![GitHub_Stars](https://img.shields.io/github/stars/square/keywhiz?style=social&color=white)](https://github.com/square/keywhiz/stargazers)  
   Square's open-source system for managing and distributing secrets and TLS certificates to infrastructure hosts over mutual TLS (mTLS).
 
-- **[Chamber (`segmentio/chamber`)](https://github.com/segmentio/chamber)** [![GitHub stars](https://img.shields.io/github/stars/segmentio/chamber?style=social&color=white)](https://github.com/segmentio/chamber/stargazers)  
+- **[Chamber (`segmentio/chamber`)](https://github.com/segmentio/chamber)** [![GitHub_Stars](https://img.shields.io/github/stars/segmentio/chamber?style=social&color=white)](https://github.com/segmentio/chamber/stargazers)  
   Segment's CLI tool for managing secrets by storing them in AWS SSM Parameter Store and injecting them into environments.
 
-- **[Secrets Store CSI Driver (`kubernetes-sigs/secrets-store-csi-driver`)](https://github.com/kubernetes-sigs/secrets-store-csi-driver)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/secrets-store-csi-driver?style=social&color=white)](https://github.com/kubernetes-sigs/secrets-store-csi-driver/stargazers)  
+- **[Secrets Store CSI Driver (`kubernetes-sigs/secrets-store-csi-driver`)](https://github.com/kubernetes-sigs/secrets-store-csi-driver)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes-sigs/secrets-store-csi-driver?style=social&color=white)](https://github.com/kubernetes-sigs/secrets-store-csi-driver/stargazers)  
   Official Kubernetes SIG driver mounting secrets and certificates stored in external enterprise vaults directly into pods as ephemeral in-memory volumes.
 
-- **[Kamaji / Knox (`pinterest/knox`)](https://github.com/pinterest/knox)** [![GitHub stars](https://img.shields.io/github/stars/pinterest/knox?style=social&color=white)](https://github.com/pinterest/knox/stargazers)  
+- **[Kamaji / Knox (`pinterest/knox`)](https://github.com/pinterest/knox)** [![GitHub_Stars](https://img.shields.io/github/stars/pinterest/knox?style=social&color=white)](https://github.com/pinterest/knox/stargazers)  
   Pinterest's open-source service for storing, rotating, and distributing cryptographic keys, TLS private keys, and service credentials across server fleets.
 
-- **[SoftHSM2 (`opendnssec/SoftHSMv2`)](https://github.com/opendnssec/SoftHSMv2)** [![GitHub stars](https://img.shields.io/github/stars/opendnssec/SoftHSMv2?style=social&color=white)](https://github.com/opendnssec/SoftHSMv2/stargazers)  
+- **[SoftHSM2 (`opendnssec/SoftHSMv2`)](https://github.com/opendnssec/SoftHSMv2)** [![GitHub_Stars](https://img.shields.io/github/stars/opendnssec/SoftHSMv2?style=social&color=white)](https://github.com/opendnssec/SoftHSMv2/stargazers)  
   Open-source software implementation of a Hardware Security Module (PKCS#11) used for cryptographic key storage and testing.
 
-- **[Phase (`phasehq/console`)](https://github.com/phasehq/console)** [![GitHub stars](https://img.shields.io/github/stars/phasehq/console?style=social&color=white)](https://github.com/phasehq/console/stargazers)  
+- **[Phase (`phasehq/console`)](https://github.com/phasehq/console)** [![GitHub_Stars](https://img.shields.io/github/stars/phasehq/console?style=social&color=white)](https://github.com/phasehq/console/stargazers)  
   Open-source end-to-end encrypted secrets management platform for developers and DevOps teams to manage and sync environment variables across apps and CI/CD.
 
-- **[CyberArk Conjur Open Source (`cyberark/conjur`)](https://github.com/cyberark/conjur)** [![GitHub stars](https://img.shields.io/github/stars/cyberark/conjur?style=social&color=white)](https://github.com/cyberark/conjur/stargazers)  
+- **[CyberArk Conjur Open Source (`cyberark/conjur`)](https://github.com/cyberark/conjur)** [![GitHub_Stars](https://img.shields.io/github/stars/cyberark/conjur?style=social&color=white)](https://github.com/cyberark/conjur/stargazers)  
   Enterprise-grade open-source secrets manager built for authenticating and authorizing containers, microservices, and CI/CD pipelines via declarative RBAC policies.
 
-- **[Pass (`zx2c4/password-store`)](https://github.com/zx2c4/password-store)** [![GitHub stars](https://img.shields.io/github/stars/zx2c4/password-store?style=social&color=white)](https://github.com/zx2c4/password-store/stargazers)  
+- **[Pass (`zx2c4/password-store`)](https://github.com/zx2c4/password-store)** [![GitHub_Stars](https://img.shields.io/github/stars/zx2c4/password-store?style=social&color=white)](https://github.com/zx2c4/password-store/stargazers)  
   Classic, minimalist UNIX open-source password and secret manager storing GPG-encrypted files inside a standard Git repository for auditable team sharing.
 
-- **[EnvKey (`envkey/envkey`)](https://github.com/envkey/envkey)** [![GitHub stars](https://img.shields.io/github/stars/envkey/envkey?style=social&color=white)](https://github.com/envkey/envkey/stargazers)  
+- **[EnvKey (`envkey/envkey`)](https://github.com/envkey/envkey)** [![GitHub_Stars](https://img.shields.io/github/stars/envkey/envkey?style=social&color=white)](https://github.com/envkey/envkey/stargazers)  
   Open-source, end-to-end encrypted configuration and secrets manager for teams, apps, and DevOps workflows.
 
-- **[Cosmian KMS (`Cosmian/kms`)](https://github.com/Cosmian/kms)** [![GitHub stars](https://img.shields.io/github/stars/Cosmian/kms?style=social&color=white)](https://github.com/Cosmian/kms/stargazers)  
+- **[Cosmian KMS (`Cosmian/kms`)](https://github.com/Cosmian/kms)** [![GitHub_Stars](https://img.shields.io/github/stars/Cosmian/kms?style=social&color=white)](https://github.com/Cosmian/kms/stargazers)  
   High-performance open-source Key Management System written in Rust implementing the OASIS KMIP protocol for cryptographic key lifecycle and envelope encryption.
 
-- **[Barbican (`openstack/barbican`)](https://github.com/openstack/barbican)** [![GitHub stars](https://img.shields.io/github/stars/openstack/barbican?style=social&color=white)](https://github.com/openstack/barbican/stargazers)  
+- **[Barbican (`openstack/barbican`)](https://github.com/openstack/barbican)** [![GitHub_Stars](https://img.shields.io/github/stars/openstack/barbican?style=social&color=white)](https://github.com/openstack/barbican/stargazers)  
   OpenStack's open-source REST API for secure storage, provisioning, and management of symmetric/asymmetric keys, passwords, and X.509 certificates.
 
 ## ⭐ Star History
