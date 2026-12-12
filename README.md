@@ -55,7 +55,7 @@ Sorted by company size (annual revenue / valuation, descending).
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending).
+Sorted by GitHub_Stars_Count (descending).
 
 - **[Vaultwarden (`dani-garcia/vaultwarden`)](https://github.com/dani-garcia/vaultwarden)** [![GitHub_Stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
   Lightweight, self-hosted open-source Bitwarden-compatible server written in Rust supporting shared organization collections, CLI automation, RBAC, MFA, and audit logs.
