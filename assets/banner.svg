@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.25">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Background Dynamic/Animated Elements (kept behind foreground text) -->
+  <g opacity="0.35">
+    <!-- Animated Data Flow Lines -->
+    <path d="M 50 260 Q 300 180 600 240 T 1150 200" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 40 Q 400 100 750 45 T 1120 85" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="8 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="4s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Floating Animated Nodes -->
+    <circle cx="150" cy="80" r="18" fill="#38bdf8" opacity="0.25">
+      <animate attributeName="cy" values="80;65;80" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="220" r="24" fill="#818cf8" opacity="0.25">
+      <animate attributeName="cy" values="220;235;220" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="70" r="14" fill="#c084fc" opacity="0.3">
+      <animate attributeName="cx" values="980;1000;980" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Key/Shield Pills in corners -->
+    <rect x="60" y="210" width="110" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="115" y="229" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="12">AES-256-GCM</text>
+
+    <rect x="1020" y="55" width="120" height="28" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="1">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1080" y="74" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="12">FIPS 140-3</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g filter="url(#glow)">
+    <text x="600" y="135" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="1">
+      Awesome Secrets &amp; Key Management
+    </text>
+  </g>
+  <rect x="420" y="152" width="360" height="4" rx="2" fill="url(#accentGrad)"/>
+  <text x="600" y="190" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500">
+    Curated SaaS Platforms, KMS, GitOps Secrets &amp; Open-Source Vaults
+  </text>
+</svg>
